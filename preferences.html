@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food & Drink Preferences</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Register Preferences</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="ideas.html">Share Ideas</a>
+            <a href="preferences.html">Preferences</a>
+            <a href="dashboard.html">Organizer Dashboard</a>
+        </nav>
+    </header>
+    <main>
+        <form id="pref-form">
+            <label for="name">Your Name:</label>
+            <input type="text" id="name" required>
+            <label for="food">Food Preferences:</label>
+            <input type="text" id="food" placeholder="e.g., Vegetarian, Allergies">
+            <label for="drink">Drink Preferences:</label>
+            <input type="text" id="drink" placeholder="e.g., Non-alcoholic, Coffee">
+            <button type="submit">Submit Preferences</button>
+        </form>
+        <div id="prefs-list"></div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Share Ideas</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Share Your Trip Ideas</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="ideas.html">Share Ideas</a>
+            <a href="preferences.html">Preferences</a>
+            <a href="dashboard.html">Organizer Dashboard</a>
+        </nav>
+    </header>
+    <main>
+        <form id="idea-form">
+            <label for="name">Your Name:</label>
+            <input type="text" id="name" required>
+            <label for="idea">Idea (e.g., activity or destination):</label>
+            <textarea id="idea" required></textarea>
+            <button type="submit">Submit Idea</button>
+        </form>
+        <div id="ideas-list"></div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
